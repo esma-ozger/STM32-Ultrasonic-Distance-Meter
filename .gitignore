@@ -1,0 +1,7 @@
+Debug/
+Release/
+.metadata/
+*.kicad_prl
+*-backups/
+*.lck
+*.zip
