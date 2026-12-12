@@ -1,0 +1,16 @@
+NUCLEO-G071RB • Mesafe ölçer • Rev C
+69,5 × 53 mm • 2 bakır katman • 1,6 mm • 120 metalize delik
+Ön görünüşte USB tarafı üstte. CN7 solda, CN10 sağda.
+Alt yüze J3 ve J4 için iki adet 2×19 dişi soket (2,54 mm) takılır.
+Soketleri seçerken takılı durumdaki kartlar arası mesafeyi kontrol et.
+Arduino soketleri, jumperlar, butonlar ve üst kartın alttaki lehim uçları birbirine değmemeli.
+Kart takılıyken USER ve RESET düğmeleri örtülür.
+J1 üst yüzde 1×4 erkek başlıktır. Sensöre kabloyla bağlantı içindir.
+Soldan sağa +5V, TRIG, ECHO, GND. Kabloyu sensörün etiketlerine göre bağla.
+U2 5621AS, noktalar altta. 1 numara sol altta. Ön ve arka sıra arası 15,24 mm.
+H1 ve H2 yazıları DIGIT_1 ve DIGIT_2 sinyallerini gösterir.
+Q1 ve Q2 BC547B. Pad 1 kolektör, 2 baz, 3 emiter. Elindeki parçayla karşılaştır.
+330 Ω   R2, R4, R5, R6, R7, R8, R9, R10
+1 kΩ    R1, R3, R11
+2 kΩ    R12
+Enerji vermeden önce yönleri ve +5V ile GND arasında kısa devre olmadığını kontrol et.
